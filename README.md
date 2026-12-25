@@ -1,6 +1,6 @@
 # Cambodia Banking Risk & Business Intelligence Platform
 
-> A full end-to-end banking analytics portfolio project by **Anna Enne** — covering synthetic data generation, PostgreSQL data warehouse, SQL analysis, and interactive Power BI dashboards.
+> A full end-to-end banking analytics portfolio project by **SOPHON RACHANA** — covering synthetic data generation, PostgreSQL data warehouse, SQL analysis, and interactive Power BI dashboards.
 
 ---
 
